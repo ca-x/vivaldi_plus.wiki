@@ -1,4 +1,11 @@
+init
+```bash
+F:\cpp\vivaldi_plus> git submodule init  
+Submodule 'minhook' (https://github.com/czyt/minhook) registered for path 'minhook'
+Submodule 'mini_gzip' (https://github.com/czyt/mini_gzip) registered for path 'mini_gzip'
 
+
+```
 update submodule
 ```bash
 E:\cpp\vivaldi_plus>git submodule update
